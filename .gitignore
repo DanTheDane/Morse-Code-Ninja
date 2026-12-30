@@ -20,3 +20,6 @@ venv/
 
 # Don't check in rendered mp3 files
 *.mp3
+
+# Output of render-local.py
+generated-sets/
